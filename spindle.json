@@ -1,0 +1,20 @@
+{
+  "identifier": "ecco",
+  "name": "Ecco",
+  "version": "1.0.0",
+  "author": "PinkThor",
+  "github": "",
+  "homepage": "",
+  "description": "Connection console: connection ranking, provider allow/deny, per-connection samplers, reasoning, model-specific prompt deltas, and lorebook picker cleanup.",
+  "permissions": [
+    "presets",
+    "generation",
+    "ui_panels",
+    "interceptor",
+    "generation_parameters",
+    "cors_proxy"
+  ],
+  "entry_backend": "dist/backend.js",
+  "minimum_lumiverse_version": "1.3.0",
+  "entry_frontend": "dist/frontend.js"
+}
